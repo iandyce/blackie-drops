@@ -76,6 +76,7 @@ const isAdmin = (req, res, next) => {
 
 // Admin Login
 app.post('/api/admin/login', (req, res) => {
+  const { email, password } = req.body;
   const adminEmail = process.env.ADMIN_EMAIL || 'admin@blackiedrops.com';
   const adminPassword = process.env.ADMIN_PASSWORD || 'admin123';
 
